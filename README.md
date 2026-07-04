@@ -6,6 +6,7 @@ This project presents an interactive Retail Sales Dashboard built in Microsoft E
 
 The dashboard enables users to filter data dynamically using slicers and provides meaningful business insights for decision-making.
 
+![Excel Retail Sales Dashboard](Dashboard-preview.PNG)
 ---
 
 ## 🛠️ Tools & Features
